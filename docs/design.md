@@ -21,7 +21,10 @@ The maximal variant uses the full emulator ISA from the Linux README. The SBI fe
 - `LEGACY` and `DBCN`: the console is the 16550 `earlycon`.
 - `PMU`, `CPPC`, `FWFT`, `VENDOR`, `DBTR`, `SSE`, `MPXY`, `SUSP`.
 
-The DTS supplies `syscon-reboot` and `syscon-poweroff`. `FDT_RESET_SYSCON` depends on `FDT_REGMAP`, so the defconfig enables `FDT_REGMAP` and `FDT_REGMAP_SYSCON` as well; without them Kconfig silently drops the reset driver and the boot print shows `---` for both devices. OpenSBI's generated `*.carray.c` driver lists do not depend on Kconfig, so a defconfig change needs `make clean` before rebuilding to regenerate them.
+The DTS supplies `syscon-reboot` and `syscon-poweroff`. Two points need attention when you change the defconfig:
+
+- `FDT_RESET_SYSCON` depends on `FDT_REGMAP`, so the defconfig also enables `FDT_REGMAP` and `FDT_REGMAP_SYSCON`. Without them, Kconfig drops the reset driver without a warning and OpenSBI prints `---` for both devices at boot.
+- Run `make clean` before you build again. The generated `*.carray.c` driver lists do not depend on Kconfig, so they are otherwise not updated.
 
 Both the minimal and maximal Linux images boot to login with this feature set.
 

@@ -2,7 +2,12 @@
 
 # RISC-V-emulator-opensbi
 
-OpenSBI build wrapper for the [RISC-V emulator](../RISC-V-emulator-Native). The wrapper pins OpenSBI at commit `ed70256dd22c09962d146e433834239825ef0616` in the shared cache and builds two `fw_jump` variants in a container: a minimal ISA build for the lean emulator and a full-ISA build for the maximal image.
+This repository builds OpenSBI for the [RISC-V emulator](../RISC-V-emulator-Native). It builds two `fw_jump` variants in a container:
+
+- a minimal ISA build for the lean emulator
+- a full ISA build for the maximal image
+
+OpenSBI is pinned at commit `ed70256dd22c09962d146e433834239825ef0616`.
 
 ## Layout
 
