@@ -2,7 +2,7 @@
 # pinned source lives in the shared cache outside both repositories.
 
 IMAGE          ?= riscv-emulator-tools-container:latest
-OPENSBI_COMMIT ?= ed70256dd22c09962d146e433834239825ef0616
+OPENSBI_COMMIT ?= 3440c2d6d4f9e97a0c755d39839c88aa41fa2fe7
 XDG_CACHE_HOME ?= $(HOME)/.cache
 CACHE          := $(XDG_CACHE_HOME)/riscv-emulator
 OPENSBI_SRC    := $(CACHE)/opensbi-$(OPENSBI_COMMIT)

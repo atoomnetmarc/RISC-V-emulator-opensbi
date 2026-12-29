@@ -7,11 +7,11 @@ This repository builds OpenSBI for the [RISC-V emulator](../RISC-V-emulator-Nati
 - a minimal ISA build for the lean emulator
 - a full ISA build for the maximal image
 
-OpenSBI is pinned at commit `ed70256dd22c09962d146e433834239825ef0616`.
+OpenSBI is pinned at commit `3440c2d6d4f9e97a0c755d39839c88aa41fa2fe7`.
 
 ## Layout
 
-- `$XDG_CACHE_HOME/riscv-emulator/opensbi-ed70256dd22c09962d146e433834239825ef0616` - pinned OpenSBI source, outside both repositories.
+- `$XDG_CACHE_HOME/riscv-emulator/opensbi-3440c2d6d4f9e97a0c755d39839c88aa41fa2fe7` - pinned OpenSBI source, outside both repositories.
 - `configs/opensbi_defconfig` - Kconfig with the FDT drivers present in `linux-mmu.dts` and the SBI extensions used by Linux.
 - `Makefile` - `fetch`, `build`, `build-max`, `clean`, `distclean` and `purge-cache` targets.
 - `build-min/` and `build-max/` - out-of-tree build outputs (gitignored).

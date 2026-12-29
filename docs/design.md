@@ -2,7 +2,7 @@
 
 ## Upstream
 
-OpenSBI is pinned at commit `ed70256dd22c09962d146e433834239825ef0616` (`v1.9-127-ged70256d`). The wrapper fetches that exact commit into the shared cache. The commit is fetched by SHA so the tested tree is reproduced exactly.
+OpenSBI is pinned at commit `3440c2d6d4f9e97a0c755d39839c88aa41fa2fe7` (`v1.9-220-g3440c2d6`). The wrapper fetches that exact commit into the shared cache. The commit is fetched by SHA so the tested tree is reproduced exactly.
 
 ## ISA
 
